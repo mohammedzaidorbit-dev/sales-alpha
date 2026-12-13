@@ -1,0 +1,1 @@
+"""AlphaStock FastAPI backend package."""

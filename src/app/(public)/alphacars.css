@@ -1,0 +1,41 @@
+/* AlphaCars Editorial Luxury Scope — strictly isolated inside (public) */
+
+.alphacars-root {
+  --ac-obsidian: #070709;
+  --ac-charcoal: #111216;
+  --ac-platinum: #f4f5f7;
+  --ac-surface: #ffffff;
+  --ac-border-dark: rgba(255, 255, 255, 0.14);
+  --ac-border-light: rgba(15, 23, 42, 0.12);
+  --ac-accent: #0078d6;
+  --ac-accent-hover: #0062b0;
+  background-color: var(--ac-obsidian);
+  color: #f8fafc;
+}
+
+.font-editorial {
+  font-family: var(--font-editorial), Georgia, Cambria, "Times New Roman", serif;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), ui-sans-serif, sans-serif;
+}
+
+@keyframes ac-slow-zoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.045);
+  }
+}
+
+.ac-hero-zoom {
+  animation: ac-slow-zoom 16s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ac-hero-zoom {
+    animation: none;
+  }
+}

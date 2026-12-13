@@ -1,0 +1,72 @@
+.alphastock-root {
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-muted: #f1f5f9;
+  --foreground: #0f172a;
+  --foreground-muted: #475569;
+  --border: #e2e8f0;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-foreground: #ffffff;
+  --success: #059669;
+  --warning: #d97706;
+  --danger: #e11d48;
+  --ring: #6366f1;
+}
+
+.dark .alphastock-root {
+  --background: #0b1120;
+  --surface: #111827;
+  --surface-muted: #1e293b;
+  --foreground: #f8fafc;
+  --foreground-muted: #94a3b8;
+  --border: #1e293b;
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
+  --primary-foreground: #ffffff;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #f43f5e;
+  --ring: #818cf8;
+}
+
+.alphastock-root * {
+  border-color: var(--border);
+}
+
+.alphastock-root ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.alphastock-root ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.alphastock-root ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+
+.alphastock-root ::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.6);
+}
+
+@media print {
+  @page {
+    margin: 10mm;
+  }
+
+  body:has(.alphastock-root) {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .alphastock-root .print-only-container {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
+
